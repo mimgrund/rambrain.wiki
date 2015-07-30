@@ -3,15 +3,24 @@ Welcome to the rambrain wiki!
 We are currently writing a paper that explains the exact use of rambrain. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using make doc or/and study the test cases in tests/*.cpp
 
 # Dependencies
-libaio pthreads openmp 
+* libaio
+* pthreads
+* openmp (for some tests)
+* mpi (for a separate test)
 
 # Compile
 cd build
 cmake ..
 make
 
-# Install
+# Install to system default locations
 make install
+
+# Run tests
+cd bin
+* ./rambrain-tests For all google test tests (rambrain_unitests and rambrain_integrationtests contain the respective subset only); Accepts all typical arguments which can be parsed by google test
+* ./rambrain-configtest A separate test for config behaviour which is a bit more realistic compared to the unit tests
+* ./rambrain-mpitest A separate test for mpi behaviour which is not compatible with gtest
 
 # Basic usage
 Link to rambrain when compiling your program. A simplistic usage example would be:
