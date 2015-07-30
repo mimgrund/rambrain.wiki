@@ -1,6 +1,10 @@
 Welcome to the rambrain wiki!
 
-We are currently writing a paper that explains the exact use of rambrain. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using make doc or/and study the test cases in tests/*.cpp
+We are currently writing a paper that explains the exact use of rambrain. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
+``` bash
+make doc
+```
+or/and study the test cases in tests/*.cpp
 
 # Dependencies
 * libaio
@@ -22,6 +26,7 @@ cd build
 cmake ..
 make
 ```
+Several options can be specified for cmake, please see the top of the base CMakeLists.txt file for documentation.
 
 # Install to system default locations
 ``` bash
