@@ -8,6 +8,13 @@ We are currently writing a paper that explains the exact use of rambrain. In the
 * openmp (for some tests)
 * mpi (for a separate test)
 
+# Compatibility
+* Currently only Linux version (in principle portable to other OS, please ask if needed)
+* Compiler which (fully) supports C++11:
+    * GCC >= 4.7 (Currently we use regular expressions from c++11, this required GCC >= 4.9; this will be taken care of in the future=
+    * Clang >= 3.3 (Possibly lower but untested)
+    * You need to get it to run on a different compiler? Just get in touch and we will see what we can do for you.
+
 # Compile
 cd build
 cmake ..
