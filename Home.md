@@ -7,24 +7,31 @@ We are currently writing a paper that explains the exact use of rambrain. In the
 * pthreads
 * openmp (for some tests)
 * mpi (for a separate test)
+* boost (if your compiler does not fully support c++11 regex like GCC < 4.9)
 
 # Compatibility
 * Currently only Linux version (in principle portable to other OS, please ask if needed)
 * Compiler which (fully) supports C++11:
-    * GCC >= 4.7 (Currently we use regular expressions from c++11, this required GCC >= 4.9; this will be taken care of in the future=
+    * GCC >= 4.7
     * Clang >= 3.3 (Possibly lower but untested)
     * You need to get it to run on a different compiler? Just get in touch and we will see what we can do for you.
 
 # Compile
+``` bash
 cd build
 cmake ..
 make
+```
 
 # Install to system default locations
+``` bash
 make install
+```
 
 # Run tests
+``` bash
 cd bin
+```
 * ./rambrain-tests For all google test tests (rambrain_unitests and rambrain_integrationtests contain the respective subset only); Accepts all typical arguments which can be parsed by google test
 * ./rambrain-configtest A separate test for config behaviour which is a bit more realistic compared to the unit tests
 * ./rambrain-mpitest A separate test for mpi behaviour which is not compatible with gtest
