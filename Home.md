@@ -6,6 +6,8 @@ make doc
 ```
 or/and study the test cases in tests/*.cpp
 
+We also provide the developer documentation [online](http://mimgrund.github.io/rambrain/).
+
 # Dependencies
 * libaio
 * pthreads
