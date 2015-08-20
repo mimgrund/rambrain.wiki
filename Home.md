@@ -6,7 +6,7 @@ make doc
 ```
 or/and study the test cases in tests/*.cpp
 
-We also provide the developer documentation [online](http://mimgrund.github.io/rambrain/).
+
 
 # Dependencies
 * libaio
@@ -28,7 +28,7 @@ cd build
 cmake ..
 make
 ```
-Several options can be specified for cmake, please see the top of the base CMakeLists.txt file for documentation.
+Several options can be specified for cmake, please see the top of the base CMakeLists.txt file for documentation. If you need to install with a custom path prefix, start with an empty build and pass -DCMAKE_INSTALL_PREFIX=/your/prefix/path to cmake. If you have compiled some libraries on your own and they are lingering in some non-standard dir, pass -DCMAKE_PREFIX_PATH=/path/to/custom/hierarchy. More information about how to tell cmake where to get standard things can be found under the [cmake wiki](http://www.cmake.org/Wiki/CMake_Useful_Variables)
 
 # Install to system default locations
 ``` bash
