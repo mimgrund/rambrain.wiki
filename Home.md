@@ -2,7 +2,7 @@ Welcome to the rambrain wiki!
 
 We are currently writing a paper that explains the exact use of rambrain. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
 ``` bash
-make doc
+make rambrain_doc
 ```
 or/and study the test cases in tests/*.cpp
 
