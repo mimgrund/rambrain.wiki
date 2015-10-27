@@ -1,12 +1,12 @@
 Welcome to the rambrain wiki!
 
-The use of rambrain may be found documented extensively in our submitted [paper](http://arxiv.org/abs/1510.06358). **Please cite this paper when using the library**. If you find our work useful, we would be happy to receive a postcard! Additionally, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
+The use of rambrain may be found documented extensively in our submitted [paper](http://arxiv.org/abs/1510.06358). **Please cite this paper when using the library**. Additionally, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
 ``` bash
 make rambrain_doc
 ```
 or/and study the test cases in tests/*.cpp
 
-
+If you find our work useful, we would be happy to receive a postcard! 
 
 # Dependencies
 * libaio
