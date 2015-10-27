@@ -1,6 +1,6 @@
 Welcome to the rambrain wiki!
 
-We are currently writing a paper that explains the exact use of rambrain. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
+The use of rambrain may be found documented extensively in our submitted [paper](http://arxiv.org/abs/1510.06358). Please cite this paper when using the library. In the meantime, you may use the following quick-start to get booted. Alternatively, you may build the doxygen documentation using
 ``` bash
 make rambrain_doc
 ```
