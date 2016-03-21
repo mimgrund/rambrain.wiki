@@ -73,3 +73,10 @@ int main(int argc, char ** argv){
   delete arr; 
 };
 ```
+
+# Planned features
+* Directly using data on disk without loading it into memory before usage
+* Multiple memory managers to use multiple strategies, e.g. one totally consecutive memory and one totally random access memory
+* Multiple swap file locations in case a disk runs out of space
+* Fancy strategy for hierarchical pointers
+* .... (open for feature requests)
